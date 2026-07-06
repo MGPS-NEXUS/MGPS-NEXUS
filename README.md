@@ -1,16 +1,39 @@
-## Hi there 👋
+# ⚓ MGPS NEXUS
 
-<!--
-**MGPS-NEXUS/MGPS-NEXUS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## AI-Based Smart Marine Growth Prevention System
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Final Year Project
+
+### Team Members
+
+- Saurabh (Project Leader | Software & AI Lead)
+- Ratnesh Tiwari
+- Anirudh P. Ajith
+- Manu George
+- Abhishek P.
+- K. Gopi
+- Arjun C.
+- Mohd. Safwan
+
+---
+
+## Project Modules
+
+- ERP
+- AI Dashboard
+- MGPS Prototype
+- Inventory
+- Finance
+- Reports
+- Hardware
+- Testing
+
+---
+
+## Status
+
+🟢 Development Started
+
+Version 1.0
